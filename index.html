@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CLIMAFIX Summit 2025 - Accelerating Climate Innovation">
+    <title>CLIMAFIX Summit 2025 - Accelerating Climate Innovation</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Floating Sidebar Toggle Button (Always Visible) -->
+    <button class="sidebar-main-toggle" id="sidebarMainToggle" onclick="toggleSidebar()" aria-label="Toggle sidebar">
+        <i data-lucide="eye" id="mainToggleIcon"></i>
+    </button>
+
+    <!-- Floating Sidebar -->
+    <div class="floating-sidebar" id="floatingSidebar">
+        <div class="sidebar-content">
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.climafix.in" target="_blank" rel="noopener noreferrer" class="sidebar-item" title="Share on Facebook">
+                <i data-lucide="facebook"></i>
+            </a>
+            <a href="https://twitter.com/intent/tweet?url=https://www.climafix.in&text=Join%20CLIMAFIX%20Summit%202025" target="_blank" rel="noopener noreferrer" class="sidebar-item" title="Share on Twitter">
+                <i data-lucide="twitter"></i>
+            </a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.climafix.in" target="_blank" rel="noopener noreferrer" class="sidebar-item" title="Share on LinkedIn">
+                <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:?subject=CLIMAFIX Summit 2025&body=Check out CLIMAFIX Summit 2025: https://www.climafix.in" class="sidebar-item" title="Share via Email">
+                <i data-lucide="mail"></i>
+            </a>
+            <a href="https://www.climafix.in/summit/" target="_blank" rel="noopener noreferrer" class="sidebar-item" title="Visit Summit">
+                <i data-lucide="calendar"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="nav-header" id="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <img src="/assets/clifamax logo.png" style="height: 50px; width: 150px;" alt="logo">
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav">
+                <button onclick="scrollToSection('summit')" class="nav-link">Summit</button>
+                <button onclick="scrollToSection('highlights')" class="nav-link">Highlights</button>
+                <button onclick="scrollToSection('past-summits')" class="nav-link">Past Summits</button>
+                <button onclick="scrollToSection('partners')" class="nav-link">Partners</button>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-primary nav-cta desktop-cta">Register Now</button>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu" id="menuToggle">
+                    <i data-lucide="menu" id="menuIcon"></i>
+                    <i data-lucide="x" id="closeIcon" style="display: none;"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-links">
+                <button onclick="scrollToSection('summit')" class="mobile-menu-link">Summit</button>
+                <button onclick="scrollToSection('highlights')" class="mobile-menu-link">Highlights</button>
+                <button onclick="scrollToSection('past-summits')" class="mobile-menu-link">Past Summits</button>
+                <button onclick="scrollToSection('partners')" class="mobile-menu-link">Partners</button>
+                <button class="btn-primary mobile-menu-cta">Register Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="calendar" class="badge-icon"></i>
+                <span>September 15, 2025</span>
+            </div>
+            <h1 class="hero-title">
+                CLIMAFIX Summit 2025
+                <br>
+                <span class="hero-title-accent">Accelerating Climate Innovation</span>
+            </h1>
+            <p class="hero-subtitle">
+                Join the world's leading climate innovators, startups, and investors in shaping a sustainable future.
+            </p>
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">0</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">0</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">0</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">0</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+
+            <div class="hero-cta-group">
+                <button class="btn-primary btn-large" onclick="scrollToSection('summit')">
+                    Explore Summit
+                    <i data-lucide="arrow-right" class="btn-icon"></i>
+                </button>
+                <button class="btn-secondary btn-large" onclick="scrollToSection('past-summits')">
+                    Past Summits
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Summit Section -->
+    <section id="summit" class="section-container section-about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-2">About CLIMAFIX Summit</h2>
+                <p class="body-large section-description">
+                    The CLIMAFIX Summit is an annual flagship event bringing together climate innovators, startups, investors, and thought leaders to address the world's most pressing environmental challenges.
+                </p>
+                <a href="https://www.climafix.in/summit/" target="_blank" rel="noopener noreferrer" class="summit-main-link">Visit Summit Main Page →</a>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <h3 class="heading-3">Innovation Showcase</h3>
+                    <p class="body-medium">
+                        Discover cutting-edge climate technologies and solutions from startups worldwide.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="heading-3">Expert Insights</h3>
+                    <p class="body-medium">
+                        Learn from global leaders, scientists, and entrepreneurs driving climate action.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i data-lucide="globe"></i>
+                    </div>
+                    <h3 class="heading-3">Global Network</h3>
+                    <p class="body-medium">
+                        Connect with a diverse community of climate enthusiasts and professionals.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="section-container section-highlights">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-2">Summit 2025 Highlights</h2>
+            </div>
+            
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-number">100+</div>
+                    <div class="highlight-subtitle">Climate Startups</div>
+                    <p class="highlight-description">Innovative solutions addressing climate challenges</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">50+</div>
+                    <div class="highlight-subtitle">Global Speakers</div>
+                    <p class="highlight-description">Industry leaders and climate experts</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">10,000+</div>
+                    <div class="highlight-subtitle">Attendees</div>
+                    <p class="highlight-description">Climate enthusiasts and professionals</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-number">25+</div>
+                    <div class="highlight-subtitle">Countries</div>
+                    <p class="highlight-description">Global participation and collaboration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Summits Section -->
+    <section id="past-summits" class="section-container section-past">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-2">Summit History</h2>
+                <p class="body-large section-description">
+                    Three years of driving climate innovation and impact
+                </p>
+            </div>
+            
+            <div class="summit-cards-grid">
+                <div class="summit-card">
+                    <div class="summit-card-header">
+                        <div class="summit-year">2023</div>
+                        <span class="summit-badge summit-badge-completed">
+                            <i data-lucide="check-circle"></i>
+                            Completed
+                        </span>
+                    </div>
+                    <h3 class="heading-3 summit-card-title">CLIMAFIX Summit 2023</h3>
+                    <p class="body-medium summit-card-description">Launching the climate innovation movement with 50+ startups and 5,000 attendees.</p>
+                    <div class="summit-card-highlights">50+ Startups • 30+ Speakers • 5,000 Attendees</div>
+                    <a href="https://climafix.in/summit/2023/" target="_blank" rel="noopener noreferrer" class="btn-secondary summit-card-btn">
+                        View Summary
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </a>
+                </div>
+                <div class="summit-card">
+                    <div class="summit-card-header">
+                        <div class="summit-year">2024</div>
+                        <span class="summit-badge summit-badge-completed">
+                            <i data-lucide="check-circle"></i>
+                            Completed
+                        </span>
+                    </div>
+                    <h3 class="heading-3 summit-card-title">CLIMAFIX Summit 2024</h3>
+                    <p class="body-medium summit-card-description">Scaling climate solutions with expanded reach and 75+ innovative startups.</p>
+                    <div class="summit-card-highlights">75+ Startups • 40+ Speakers • 8,000 Attendees</div>
+                    <a href="https://climafix.in/summit/2024/" target="_blank" rel="noopener noreferrer" class="btn-secondary summit-card-btn">
+                        View Summary
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </a>
+                </div>
+                <div class="summit-card">
+                    <div class="summit-card-header">
+                        <div class="summit-year">2025</div>
+                        <span class="summit-badge summit-badge-upcoming">
+                            <i data-lucide="clock"></i>
+                            Upcoming
+                        </span>
+                    </div>
+                    <h3 class="heading-3 summit-card-title">CLIMAFIX Summit 2025</h3>
+                    <p class="body-medium summit-card-description">Accelerating global climate action with the largest gathering yet.</p>
+                    <div class="summit-card-highlights">100+ Startups • 50+ Speakers • 10,000+ Expected</div>
+                    <a href="https://climafix.in/summit/2025/" target="_blank" rel="noopener noreferrer" class="btn-secondary summit-card-btn">
+                        Learn More
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="section-container section-partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-2">Our Partners</h2>
+                <p class="body-large section-description">
+                    Collaborating with leading organizations to accelerate climate action
+                </p>
+            </div>
+            
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-logo">CIF</div>
+                    <div class="partner-name">Climate Innovation Fund</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">GTA</div>
+                    <div class="partner-name">Green Tech Alliance</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">SFN</div>
+                    <div class="partner-name">Sustainable Future Network</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">EVC</div>
+                    <div class="partner-name">EcoVentures Capital</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">GCI</div>
+                    <div class="partner-name">Global Climate Initiative</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">IH</div>
+                    <div class="partner-name">Innovation Hub</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-container section-cta">
+        <div class="container">
+            <div class="cta-content">
+                <i data-lucide="trending-up" class="cta-icon"></i>
+                <h2 class="heading-2">Join the Climate Revolution</h2>
+                <p class="body-large">
+                    Be part of CLIMAFIX Summit 2025 and connect with innovators shaping our planet's future.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large">
+                        Register Now
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </button>
+                    <button class="btn-secondary btn-large">Partner With Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i data-lucide="lightbulb" class="logo-icon"></i>
+                        <span class="logo-text">CLIMAFIX</span>
+                    </div>
+                    <p class="footer-description">
+                        Accelerating climate innovation through collaboration and technology.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><button onclick="scrollToSection('summit')" class="footer-link">About Summit</button></li>
+                        <li><button onclick="scrollToSection('highlights')" class="footer-link">Highlights</button></li>
+                        <li><button onclick="scrollToSection('past-summits')" class="footer-link">Past Summits</button></li>
+                        <li><button onclick="scrollToSection('partners')" class="footer-link">Partners</button></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:info@climafix.in" class="footer-link">info@climafix.in</a></li>
+                        <li><a href="https://www.climafix.in" target="_blank" rel="noopener noreferrer" class="footer-link">www.climafix.in</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2025 CLIMAFIX. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
